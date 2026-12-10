@@ -1,0 +1,1 @@
+The installer retrieves Poppins Regular, Medium, SemiBold and its OFL license from the official Google Fonts repository. The build embeds them in the executable. This source archive does not redistribute font binaries. Direct developer builds without fonts use egui fallback typography; the installer requires valid font files.

@@ -1,0 +1,2 @@
+use std::{env,fs,path::PathBuf};
+fn main(){let out=PathBuf::from(env::var_os("OUT_DIR").expect("OUT_DIR"));for font in ["Poppins-Regular.ttf","Poppins-Medium.ttf","Poppins-SemiBold.ttf"]{let path=PathBuf::from("assets/fonts").join(font);println!("cargo:rerun-if-changed={}",path.display());if path.exists(){fs::copy(path,out.join(font)).expect("Copy font");}else{fs::write(out.join(font),[]).expect("Write empty development font fallback");}}}

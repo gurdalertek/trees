@@ -1,0 +1,12 @@
+
+/target/
+/cache/
+/logs/
+/snapshots/
+.env
+.env.*
+*.log
+*.zip
+*.tar.gz
+*.pem
+*.key
